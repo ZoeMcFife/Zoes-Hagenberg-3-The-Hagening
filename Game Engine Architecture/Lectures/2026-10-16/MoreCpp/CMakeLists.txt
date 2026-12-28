@@ -3,5 +3,5 @@ project(MoreCpp)
 
 set(CMAKE_CXX_STANDARD 26)
 
-add_executable(MoreCpp ex13.cpp
+add_executable(MoreCpp ex11.cpp
 )

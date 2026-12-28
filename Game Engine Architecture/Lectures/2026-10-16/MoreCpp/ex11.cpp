@@ -44,12 +44,22 @@ public:
 
 int main() 
 {
-    Player player;
+    int arr[3][3];
+
+    cout<< sizeof(arr) / sizeof(arr[0][0]) <<endl;
+
+   /* Player player;
     Enemy enemy;
     Coin coin;
     // TODO: Create the array here, then update every object in a loop
 
-    GameObject* objects[] = {&player, &enemy, &coin};
+    //GameObject* objects[] = {&player, &enemy, &coin};
+
+    GameObject* objects = new GameObject[3];
+
+    objects[0] = player;
+    objects[1] = coin;
+    objects[2] = enemy;
 
     for (int i = 0; i < 4; i++)
     {
@@ -60,7 +70,7 @@ int main()
     // Expected output:
     //Player moves
     //Enemy patrols
-    //Coin spins
+    //Coin spins*/
 
     return 0;
 }
